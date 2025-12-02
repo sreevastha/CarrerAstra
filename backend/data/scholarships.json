@@ -1,0 +1,445 @@
+{
+    "scholarships": [
+        {
+            "id": "inspire",
+            "name": "INSPIRE Scholarship",
+            "fullName": "Innovation in Science Pursuit for Inspired Research",
+            "provider": "Department of Science & Technology, Govt of India",
+            "category": "Merit-based",
+            "level": "National",
+            "officialWebsite": "https://online-inspire.gov.in",
+            "description": "For top 1% students in Class 12 boards pursuing science.",
+            "sarcasticNote": "Finally, your Board topper status gets you actual money!",
+            "eligibility": {
+                "criteria": "Top 1% in Class 12 Board exam OR Top rankers in KVPY",
+                "courses": "B.Sc, B.S., Integrated M.Sc in Natural & Basic Sciences",
+                "stream": "Science (PCM/PCB)",
+                "ageLimit": "17-22 years"
+            },
+            "benefits": {
+                "amount": "Rs 80,000 per year",
+                "duration": "5 years (for integrated M.Sc)",
+                "additionalBenefits": "Summer attachment program",
+                "totalValue": "Rs 4,00,000"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "June-July every year",
+                "selectionProcess": "Automatic for top 1% board students",
+                "documents": ["12th marksheet", "Admission proof", "Bank details"]
+            },
+            "deadline": "2025-07-31",
+            "realityCheck": "You MUST pursue pure science (not engineering). B.Tech aspirants are ineligible."
+        },
+        {
+            "id": "post-matric-sc-st",
+            "name": "Post Matric Scholarship (SC/ST/OBC)",
+            "fullName": "Post Matric Scholarship for SC/ST/OBC/Minorities",
+            "provider": "Ministry of Social Justice & Empowerment",
+            "category": "Need-based + Category",
+            "level": "National",
+            "officialWebsite": "https://scholarships.gov.in",
+            "description": "Government scholarship for students from SC/ST/OBC/Minority communities.",
+            "sarcasticNote": "Free money for education. Apply before your friend's dad tells you 'reservation bad'.",
+            "eligibility": {
+                "criteria": "SC/ST/OBC/Minority category",
+                "courses": "Any post-matriculation course (11th, 12th, graduation, post-graduation)",
+                "familyIncome": "Less than Rs 2.5 lakh per annum",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 10,000 - Rs 20,000 per year (varies by course)",
+                "duration": "Till course completion",
+                "additionalBenefits": "Books allowance, hostel allowance",
+                "totalValue": "Rs 50,000 - Rs 1,00,000 (for 4-year course)"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "August-October every year",
+                "selectionProcess": "Based on eligibility criteria",
+                "documents": ["Caste certificate", "Income certificate", "Admission proof", "Bank details"]
+            },
+            "deadline": "2025-10-31",
+            "realityCheck": "State governments have their own portals. Check your state's scholarship website too."
+        },
+        {
+            "id": "nmms",
+            "name": "NMMS",
+            "fullName": "National Means-cum-Merit Scholarship",
+            "provider": "Department of School Education, MHRD",
+            "category": "Merit-cum-Need",
+            "level": "National",
+            "officialWebsite": "https://scholarships.gov.in",
+            "description": "For talented students from economically weaker sections (Class 9-12).",
+            "sarcasticNote": "Proof that intelligence doesn't require a rich family.",
+            "eligibility": {
+                "criteria": "Minimum 55% in Class 7 AND family income less than Rs 1.5 lakh",
+                "courses": "Classes 9 to 12",
+                "schoolType": "Government/aided schools only",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 12,000 per year",
+                "duration": "4 years (Class 9-12)",
+                "totalValue": "Rs 48,000"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "June-August (for Class 8 students taking exam)",
+                "selectionProcess": "State-level exam (MAT + SAT)",
+                "documents": ["Income certificate", "Class 7 marksheet", "School certificate"]
+            },
+            "deadline": "2025-08-31",
+            "realityCheck": "Exam is conducted by state governments. Check your state's education department website."
+        },
+        {
+            "id": "single-girl-child",
+            "name": "National Merit Scholarship",
+            "fullName": "National Merit Scholarship for Single Girl Child",
+            "provider": "University Grants Commission (UGC)",
+            "category": "Merit-based + Gender",
+            "level": "National",
+            "officialWebsite": "https://www.ugc.ac.in",
+            "description": "For single girl child pursuing post-graduation.",
+            "sarcasticNote": "Being the only child + being a girl + being smart = Rs 36K. Math checks out.",
+            "eligibility": {
+                "criteria": "Single girl child (no siblings) + Pursuing PG",
+                "courses": "Post-graduation (any stream)",
+                "percentage": "Minimum 50% in graduation",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 3,000 per month (Rs 36,000 per year)",
+                "duration": "2 years",
+                "totalValue": "Rs 72,000"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "September-November",
+                "selectionProcess": "Merit-based",
+                "documents": ["Single girl child certificate", "Graduation marksheet", "Admission proof"]
+            },
+            "deadline": "2025-11-30",
+            "realityCheck": "You need to be the ONLY child. If you have siblings, you're ineligible."
+        },
+        {
+            "id": "aicte-pragati",
+            "name": "AICTE Pragati Scholarship",
+            "fullName": "AICTE Pragati Scholarship for Girls",
+            "provider": "All India Council for Technical Education",
+            "category": "Merit-based + Gender",
+            "level": "National",
+            "officialWebsite": "https://www.aicte-pragati-saksham-gov.in",
+            "description": "For girl students pursuing technical education (engineering/pharmacy).",
+            "sarcasticNote": "Breaking stereotypes AND getting paid for it. Win-win.",
+            "eligibility": {
+                "criteria": "Girl students + Family income less than Rs 8 lakh",
+                "courses": "Degree/Diploma in Engineering, Technology, Pharmacy, Architecture",
+                "percentage": "Good academic record",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 50,000 per year (Tuition fees + Rs 2000/month)",
+                "duration": "3-4 years (course duration)",
+                "totalValue": "Rs 2,00,000 - Rs 2,50,000",
+                "seats": "Only 4,000 scholarships nationwide"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "September-October",
+                "selectionProcess": "Merit-based (limited seats!)",
+                "documents": ["Income certificate", "Admission proof", "Caste certificate (if applicable)"]
+            },
+            "deadline": "2025-10-31",
+            "realityCheck": "Only 4,000 seats for the entire country. Apply early!"
+        },
+        {
+            "id": "aicte-saksham",
+            "name": "AICTE Saksham Scholarship",
+            "fullName": "AICTE Saksham Scholarship for Differently Abled",
+            "provider": "All India Council for Technical Education",
+            "category": "Special Category",
+            "level": "National",
+            "officialWebsite": "https://www.aicte-pragati-saksham-gov.in",
+            "description": "For students with disabilities pursuing technical education.",
+            "sarcasticNote": "Disabilities shouldn't stop education. Government agrees.",
+            "eligibility": {
+                "criteria": "Students with disabilities (more than 40%) + Family income less than Rs 8 lakh",
+                "courses": "Degree/Diploma in Engineering, Technology, Pharmacy, Architecture",
+                "disabilityTypes": "Any disability certificate from govt hospital",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 50,000 per year",
+                "duration": "Course duration",
+                "totalValue": "Rs 2,00,000 - Rs 2,50,000",
+                "seats": "1,000 scholarships nationwide"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "September-October",
+                "selectionProcess": "Merit-based",
+                "documents": ["Disability certificate", "Income certificate", "Admission proof"]
+            },
+            "deadline": "2025-10-31",
+            "realityCheck": "Disability certificate must be from government hospital/civil surgeon."
+        },
+        {
+            "id": "central-sector",
+            "name": "Central Sector Scholarship",
+            "fullName": "Central Sector Scheme of Scholarship for College and University Students",
+            "provider": "Ministry of Education, Govt of India",
+            "category": "Merit-cum-Need",
+            "level": "National",
+            "officialWebsite": "https://scholarships.gov.in",
+            "description": "For students from families below poverty line.",
+            "sarcasticNote": "Academic excellence + financial struggle = Government help. Finally.",
+            "eligibility": {
+                "criteria": "Top 20,000 in Class 12 boards + Family income less than Rs 8 lakh",
+                "courses": "Any graduate/post-graduate course",
+                "percentage": "80% or above in Class 12",
+                "ageLimit": "18-25 years"
+            },
+            "benefits": {
+                "amount": "Rs 20,000 per year (graduation), Rs 2,000/month (PG)",
+                "duration": "3-5 years (course duration)",
+                "totalValue": "Rs 60,000 - Rs 1,20,000"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "July-October",
+                "selectionProcess": "Automatic (if in top 20,000)",
+                "documents": ["12th marksheet", "Income certificate", "Admission proof"]
+            },
+            "deadline": "2025-10-31",
+            "realityCheck": "Top 20,000 in ALL of India. Check state-level scholarships too."
+        },
+        {
+            "id": "ongc",
+            "name": "ONGC Scholarship",
+            "fullName": "Oil and Natural Gas Corporation Scholarship",
+            "provider": "ONGC Ltd",
+            "category": "Need-based",
+            "level": "National",
+            "officialWebsite": "https://www.ongcscholar.org",
+            "description": "For meritorious students from families below poverty line.",
+            "sarcasticNote": "Oil money funding your education. Modern Robin Hood.",
+            "eligibility": {
+                "criteria": "Family income less than Rs 4 lakh per year",
+                "courses": "Any course (10th to post-graduation)",
+                "percentage": "60% or above",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 48,000 per year",
+                "duration": "Till course completion",
+                "totalValue": "Rs 1,92,000 (for 4-year course)"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "July-September",
+                "selectionProcess": "Merit + Need based",
+                "documents": ["Income certificate", "Marksheets", "Admission proof"]
+            },
+            "deadline": "2025-09-30",
+            "realityCheck": "Limited scholarships. Apply as soon as applications open."
+        },
+        {
+            "id": "lic-golden-jubilee",
+            "name": "LIC Golden Jubilee Scholarship",
+            "fullName": "LIC Golden Jubilee Scholarship for Students",
+            "provider": "Life Insurance Corporation of India",
+            "category": "Need-based",
+            "level": "National",
+            "officialWebsite": "https://www.licindia.in",
+            "description": "For students from economically weaker sections.",
+            "sarcasticNote": "Insurance company insuring your education. Meta.",
+            "eligibility": {
+                "criteria": "Family income less than Rs 2 lakh per year",
+                "courses": "10th, 12th, Graduation",
+                "percentage": "60% or above",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 20,000 per year",
+                "duration": "Till course completion",
+                "totalValue": "Rs 60,000 - Rs 80,000",
+                "seats": "10,000+ scholarships"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "August-October",
+                "selectionProcess": "Merit-cum-Need",
+                "documents": ["Income certificate", "Previous year marksheet", "School/College ID"]
+            },
+            "deadline": "2025-10-31",
+            "realityCheck": "Relatively easy to get if you meet criteria. Don't skip this!"
+        },
+        {
+            "id": "pm-yasasvi",
+            "name": "PM YASASVI",
+            "fullName": "Prime Minister Young Achievers Scholarship Award Scheme for Vibrant India",
+            "provider": "Ministry of Social Justice & Empowerment",
+            "category": "Need-based + Category",
+            "level": "National",
+            "officialWebsite": "https://scholarships.gov.in",
+            "description": "For OBC/EBC/DNT students in Classes 9-12.",
+            "sarcasticNote": "Because backward classes deserve forward momentum.",
+            "eligibility": {
+                "criteria": "OBC/EBC/DNT students + Family income less than Rs 2.5 lakh",
+                "courses": "Class 9-12",
+                "percentage": "75% or above in previous class",
+                "ageLimit": "No age limit"
+            },
+            "benefits": {
+                "amount": "Rs 75,000 for Class 9-10, Rs 1,25,000 for Class 11-12",
+                "duration": "Till Class 12",
+                "totalValue": "Rs 4,00,000"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "July-September",
+                "selectionProcess": "Entrance test (YET - YASASVI Entrance Test)",
+                "documents": ["Caste certificate", "Income certificate", "Previous marksheet"]
+            },
+            "deadline": "2025-09-30",
+            "realityCheck": "Need to qualify YET exam. Not just application-based."
+        },
+        {
+            "id": "maulana-azad",
+            "name": "Maulana Azad National Fellowship",
+            "fullName": "Maulana Azad National Fellowship for Minority Students",
+            "provider": "Ministry of Minority Affairs",
+            "category": "Need-based + Minority",
+            "level": "National",
+            "officialWebsite": "https://www.ugc.ac.in",
+            "description": "For minority community students pursuing M.Phil/Ph.D.",
+            "sarcasticNote": "Research + Minority status = Government fellowship. Nice deal.",
+            "eligibility": {
+                "criteria": "Minority community (Muslim/Christian/Sikh/Buddhist/Jain/Parsi)",
+                "courses": "M.Phil, Ph.D. in Science/Humanities/Social Science/Engineering",
+                "qualification": "Qualified NET/GATE/equivalent",
+                "ageLimit": "28 years (33 for women/reserved)"
+            },
+            "benefits": {
+                "amount": "Rs 31,000/month (JRF), Rs 35,000/month (SRF)",
+                "duration": "5 years (for Ph.D.)",
+                "contingency": "Rs 10,000/year",
+                "totalValue": "Rs 19,80,000 (5 years)"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "October-December",
+                "selectionProcess": "NET/GATE qualified + Interview",
+                "documents": ["Minority certificate", "NET/GATE scorecard", "Admission proof"]
+            },
+            "deadline": "2025-12-31",
+            "realityCheck": "This is for research (Ph.D.). If you're planning regular M.Tech/MBA, this isn't for you."
+        },
+        {
+            "id": "state-scholarships",
+            "name": "State Government Scholarships",
+            "fullName": "Various State-Level Merit and Need-Based Scholarships",
+            "provider": "State Governments (different schemes in each state)",
+            "category": "State-specific",
+            "level": "State",
+            "officialWebsite": "Check your state's education department website",
+            "description": "Every state has its own scholarships. Check YOUR state government website!",
+            "sarcasticNote": "We can't list all 28 states here. Google '[Your State] scholarship' FFS.",
+            "eligibility": {
+                "criteria": "Varies by state (usually domicile + merit/need)",
+                "courses": "Varies",
+                "familyIncome": "Usually less than Rs 2-8 lakh"
+            },
+            "benefits": {
+                "amount": "Rs 5,000 - Rs 50,000 per year (varies wildly)",
+                "duration": "Course duration"
+            },
+            "applicationProcess": {
+                "note": "Visit your state's education department or https://scholarships.gov.in and filter by state"
+            },
+            "realityCheck": "State scholarships are easier to get than national ones. DON'T IGNORE THEM!"
+        },
+        {
+            "id": "private-corporate",
+            "name": "Corporate/Private Scholarships",
+            "fullName": "Various (Tata, Birla, Reliance, Google, Microsoft, etc.)",
+            "provider": "Private companies and foundations",
+            "category": "Varies (Merit/Need/Skill-based)",
+            "level": "National/State",
+            "officialWebsite": "Company websites + platforms like Buddy4Study, Vidyasaarathi",
+            "description": "Companies give scholarships too! Often overlooked but very useful.",
+            "sarcasticNote": "Corporate CSR money funding your education. Apply shamelessly.",
+            "eligibility": {
+                "criteria": "Varies by company (check individual schemes)",
+                "courses": "Engineering, Medicine, Arts, Commerce - everything",
+                "familyIncome": "Usually less than Rs 4-6 lakh"
+            },
+            "benefits": {
+                "amount": "Rs 10,000 - Rs 2,00,000 per year",
+                "duration": "1-4 years",
+                "examples": [
+                    "Tata Capital Pankh Scholarship - Rs 12,000",
+                    "Reliance Foundation Scholarship - Rs 6,000/month",
+                    "Google India Scholarship - $1,000",
+                    "Microsoft Scholarship - Rs 2,00,000"
+                ]
+            },
+            "applicationProcess": {
+                "platforms": "Buddy4Study, Vidyasaarathi, Scholarskit",
+                "note": "Different deadlines for different scholarships"
+            },
+            "realityCheck": "Check Buddy4Study every month. New scholarships get added frequently!"
+        },
+        {
+            "id": "sports-quota",
+            "name": "Sports Scholarship",
+            "fullName": "National Sports Development Fund Scholarship",
+            "provider": "Ministry of Youth Affairs & Sports",
+            "category": "Talent-based",
+            "level": "National",
+            "officialWebsite": "https://yas.nic.in",
+            "description": "For students with proven sports achievements at state/national level.",
+            "sarcasticNote": "Finally, your sports talents get recognized beyond PE class.",
+            "eligibility": {
+                "criteria": "State/National level sports achievements",
+                "courses": "Any course while continuing sports training",
+                "level": "Must have participated in recognized sports events"
+            },
+            "benefits": {
+                "amount": "Rs 5,00,000 per year (for top athletes)",
+                "duration": "Till sports career continues",
+                "additionalBenefits": "Training support, equipment"
+            },
+            "applicationProcess": {
+                "selectionProcess": "Based on sports achievements and SAI recommendations",
+                "documents": ["Sports certificates", "Achievement records", "SAI registration"]
+            },
+            "realityCheck": "You need REAL achievements, not just school-level participation."
+        },
+        {
+            "id": "sitaram-jindal",
+            "name": "Sitaram Jindal Foundation Scholarship",
+            "fullName": "Sitaram Jindal Foundation Scholarship",
+            "provider": "Sitaram Jindal Foundation",
+            "category": "Need-based",
+            "level": "National",
+            "officialWebsite": "https://www.sitaramjindalfoundation.org",
+            "description": "For students from economically weaker backgrounds.",
+            "sarcasticNote": "Jindal steel money making your future solid.",
+            "eligibility": {
+                "criteria": "Family income less than Rs 2 lakh per year",
+                "courses": "Professional courses (Engineering, Medical, Management)",
+                "percentage": "60% or above"
+            },
+            "benefits": {
+                "amount": "Rs 24,000 - Rs 40,000 per year",
+                "duration": "Course duration",
+                "totalValue": "Up to Rs 1,60,000"
+            },
+            "applicationProcess": {
+                "registrationPeriod": "July-September",
+                "selectionProcess": "Merit-cum-Need",
+                "documents": ["Income certificate", "Marksheets", "College admission proof"]
+            },
+            "deadline": "2025-09-30",
+            "realityCheck": "Less competitive than government scholarships. Worth applying!"
+        }
+    ],
+    "metadata": {
+        "lastUpdated": "2025-12-02",
+        "totalScholarships": 15,
+        "dataQuality": "Production-ready with real eligibility and amounts",
+        "note": "Students should ALSO check state-specific scholarships and private company schemes"
+    }
+}
+

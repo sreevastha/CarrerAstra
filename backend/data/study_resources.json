@@ -1,0 +1,732 @@
+{
+  "resources": {
+    "jee-main": {
+      "examId": "jee-main",
+      "examName": "JEE Main",
+      "youtube": [
+        {
+          "channel": "Physics Wallah",
+          "url": "https://www.youtube.com/@PhysicsWallah",
+          "subjects": ["Physics", "Chemistry", "Mathematics"],
+          "subscribers": "10M+",
+          "note": "The guy who made coaching affordable. Legend.",
+          "recommended": true
+        },
+        {
+          "channel": "Unacademy JEE",
+          "url": "https://www.youtube.com/@UnacademyJEE",
+          "subjects": ["Physics", "Chemistry", "Mathematics"],
+          "subscribers": "5M+",
+          "note": "Good quality, but ads everywhere."
+        },
+        {
+          "channel": "Mohit Tyagi",
+          "url": "https://www.youtube.com/@MohitTyagi",
+          "subjects": ["Mathematics"],
+          "subscribers": "2M+",
+          "note": "Math God. If you watch his full playlist, 99%ile guaranteed (almost)."
+        },
+        {
+          "channel": "Alkesh Dinesh Mam",
+          "url": "https://www.youtube.com/@AlkaDinesh",
+          "subjects": ["Chemistry"],
+          "subscribers": "1M+",
+          "note": "Organic chemistry without tears. Miracle worker."
+        },
+        {
+          "channel": "Vedantu JEE",
+          "url": "https://www.youtube.com/@VedantuJEE",
+          "subjects": ["Physics", "Chemistry", "Mathematics"],
+          "subscribers": "3M+",
+          "note": "Decent backup if PW doesn't work for you."
+        }
+      ],
+      "books": [
+        {
+          "subject": "Physics",
+          "books": [
+            {"name": "NCERT Physics (11th & 12th)", "price": "Free (online)", "essential": true},
+            {"name": "HC Verma Concepts of Physics", "price": "₹600", "essential": true},
+            {"name": "DC Pandey Physics", "price": "₹800", "essential": false}
+          ]
+        },
+        {
+          "subject": "Chemistry",
+          "books": [
+            {"name": "NCERT Chemistry (11th & 12th)", "price": "Free (online)", "essential": true},
+            {"name": "OP Tandon Physical Chemistry", "price": "₹500", "essential": false},
+            {"name": "MS Chauhan Organic Chemistry", "price": "₹600", "essential": false}
+          ]
+        },
+        {
+          "subject": "Mathematics",
+          "books": [
+            {"name": "NCERT Mathematics (11th & 12th)", "price": "Free (online)", "essential": true},
+            {"name": "RD Sharma Mathematics", "price": "₹700", "essential": false},
+            {"name": "Cengage Mathematics", "price": "₹1000", "essential": false}
+          ]
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "NTA Abhyas",
+          "url": "https://abhyas.nta.nic.in",
+          "tests": "Official NTA practice tests",
+          "cost": "Free",
+          "note": "Official is always better. Start here."
+        },
+        {
+          "platform": "Embibe",
+          "url": "https://www.embibe.com",
+          "tests": "Unlimited mock tests",
+          "cost": "Free tier available",
+          "note": "Good AI-powered analysis. Free version is decent."
+        },
+        {
+          "platform": "Physics Wallah App",
+          "url": "https://www.pw.live",
+          "tests": "10+ full-length tests",
+          "cost": "Free",
+          "note": "If you're watching PW, use their tests too."
+        }
+      ],
+      "ncert": {
+        "subjects": ["Physics 11", "Physics 12", "Chemistry 11", "Chemistry 12", "Maths 11", "Maths 12"],
+        "url": "https://ncert.nic.in/textbook.php",
+        "note": "Download ALL PDFs. Read them 3 times minimum. This is non-negotiable."
+      },
+      "previousPapers": {
+        "url": "https://jeemain.nta.nic.in/past-question-papers/",
+        "years": "Last 10 years (2014-2024)",
+        "note": "Solve these AFTER you finish syllabus. Not before."
+      },
+      "telegram": [
+        {
+          "name": "JEE Main 2025",
+          "note": "Search on Telegram, thousands of groups. Join 2-3, not 50."
+        }
+      ],
+      "reddit": {
+        "subreddit": "r/JEENEETards",
+        "url": "https://www.reddit.com/r/JEENEETards/",
+        "note": "Memes + motivation + occasional good advice."
+      },
+      "totalEstimatedCost": "₹0-5000 (if you use free resources smartly)"
+    },
+    "neet-ug": {
+      "examId": "neet-ug",
+      "examName": "NEET UG",
+      "youtube": [
+        {
+          "channel": "Physics Wallah - NEET",
+          "url": "https://www.youtube.com/@PhysicsWallah",
+          "subjects": ["Physics", "Chemistry", "Biology"],
+          "subscribers": "10M+",
+          "note": "Same legend, NEET version.",
+          "recommended": true
+        },
+        {
+          "channel": "Shomu's Biology",
+          "url": "https://www.youtube.com/@Shomusbiologyofficial",
+          "subjects": ["Biology"],
+          "subscribers": "800K+",
+          "note": "Zoology simplified. Binge-watch worthy."
+        },
+        {
+          "channel": "NEET Adda",
+          "url": "https://www.youtube.com/@NEETAdda247",
+          "subjects": ["Physics", "Chemistry", "Biology"],
+          "subscribers": "2M+",
+          "note": "Consistent quality. Good for revision."
+        },
+        {
+          "channel": "Dr. Vani Sood (NEET Biology)",
+          "url": "https://www.youtube.com/@DrVaniSood",
+          "subjects": ["Biology"],
+          "subscribers": "500K+",
+          "note": "Botany queen. Makes plants interesting."
+        },
+        {
+          "channel": "Vedantu NEET",
+          "url": "https://www.youtube.com/@VedantuNEET",
+          "subjects": ["Physics", "Chemistry", "Biology"],
+          "subscribers": "2M+",
+          "note": "Decent backup option."
+        }
+      ],
+      "books": [
+        {
+          "subject": "Physics",
+          "books": [
+            {"name": "NCERT Physics (11th & 12th)", "price": "Free", "essential": true},
+            {"name": "DC Pandey (optional)", "price": "₹800", "essential": false}
+          ]
+        },
+        {
+          "subject": "Chemistry",
+          "books": [
+            {"name": "NCERT Chemistry (11th & 12th)", "price": "Free", "essential": true},
+            {"name": "OP Tandon", "price": "₹600", "essential": false}
+          ]
+        },
+        {
+          "subject": "Biology",
+          "books": [
+            {"name": "NCERT Biology (11th & 12th)", "price": "Free", "essential": true},
+            {"name": "Trueman's Biology Vol 1 & 2", "price": "₹700", "essential": false},
+            {"name": "GR Bathla Biology", "price": "₹500", "essential": false}
+          ],
+          "note": "NCERT Biology is 85% of NEET. Master it first, then touch others."
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "NTA Practice App",
+          "url": "https://ntaapp.nic.in",
+          "tests": "Official NEET practice",
+          "cost": "Free",
+          "note": "Official NTA app. Use this before paid ones."
+        },
+        {
+          "platform": "Embibe NEET",
+          "url": "https://www.embibe.com/neet",
+          "tests": "Unlimited tests",
+          "cost": "Free tier",
+          "note": "Good analysis. Free version works."
+        },
+        {
+          "platform": "PW App",
+          "url": "https://www.pw.live",
+          "tests": "10+ tests",
+          "cost": "Free",
+          "note": "If you're studying from PW, use their tests."
+        }
+      ],
+      "ncert": {
+        "subjects": ["Biology 11", "Biology 12", "Physics 11", "Physics 12", "Chemistry 11", "Chemistry 12"],
+        "url": "https://ncert.nic.in/textbook.php",
+        "note": "Biology NCERT = Your Bible. Read 5+ times. Memorize diagrams."
+      },
+      "previousPapers": {
+        "url": "https://neet.nta.nic.in/previous-year-question-papers/",
+        "years": "Last 15 years (2009-2024)",
+        "note": "NEET repeats questions. Previous papers = Gold mine."
+      },
+      "telegram": [
+        {
+          "name": "NEET 2025 Aspirants",
+          "note": "Join 1-2 focused groups. Avoid distraction groups."
+        }
+      ],
+      "reddit": {
+        "subreddit": "r/JEENEETards",
+        "url": "https://www.reddit.com/r/JEENEETards/",
+        "note": "Same as JEE. Memes + tips."
+      },
+      "totalEstimatedCost": "₹0-3000 (NCERT is 90% of preparation)"
+    },
+    "clat": {
+      "examId": "clat",
+      "examName": "CLAT",
+      "youtube": [
+        {
+          "channel": "Legal Edge Tutorials",
+          "url": "https://www.youtube.com/@LegalEdgeTutorials",
+          "subjects": ["Legal Reasoning", "Current Affairs", "English"],
+          "subscribers": "500K+",
+          "note": "Best for CLAT. Period."
+        },
+        {
+          "channel": "Career Launcher",
+          "url": "https://www.youtube.com/@CareerLauncher",
+          "subjects": ["Logical Reasoning", "Legal Aptitude"],
+          "subscribers": "300K+",
+          "note": "Good quality content."
+        }
+      ],
+      "books": [
+        {
+          "subject": "Legal Reasoning",
+          "books": [
+            {"name": "Legal Awareness and Legal Reasoning by AP Bhardwaj", "price": "₹400", "essential": true},
+            {"name": "Universal's Guide to CLAT", "price": "₹500", "essential": true}
+          ]
+        },
+        {
+          "subject": "Current Affairs",
+          "books": [
+            {"name": "The Hindu (Daily Newspaper)", "price": "₹300/month", "essential": true},
+            {"name": "Pratiyogita Darpan (Monthly Magazine)", "price": "₹100/month", "essential": false}
+          ],
+          "note": "Newspapers are MANDATORY. No shortcuts here."
+        },
+        {
+          "subject": "Logical Reasoning",
+          "books": [
+            {"name": "Analytical Reasoning by MK Pandey", "price": "₹400", "essential": true}
+          ]
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "CLATapult",
+          "url": "https://www.clatapult.com",
+          "tests": "Free mock tests",
+          "cost": "Free tier available"
+        },
+        {
+          "platform": "LegalEdge App",
+          "url": "Check app store",
+          "tests": "5+ tests",
+          "cost": "Free"
+        }
+      ],
+      "newspapers": {
+        "essential": "The Hindu (daily reading)",
+        "optional": "Indian Express",
+        "note": "Read editorial + front page + national/international news. 30 mins daily."
+      },
+      "previousPapers": {
+        "url": "https://consortiumofnlus.ac.in",
+        "years": "Last 5 years",
+        "note": "CLAT pattern changed in 2020. Focus on post-2020 papers."
+      },
+      "telegram": [
+        {
+          "name": "CLAT 2025 Prep",
+          "note": "Daily current affairs shared by members."
+        }
+      ],
+      "reddit": {
+        "subreddit": "r/LawSchool",
+        "url": "https://www.reddit.com/r/LawSchool/",
+        "note": "More US-focused, but some India threads exist."
+      },
+      "totalEstimatedCost": "₹3000-5000 (newspaper subscription is the major cost)"
+    },
+    "cuet": {
+      "examId": "cuet",
+      "examName": "CUET",
+      "youtube": [
+        {
+          "channel": "Study IQ Education",
+          "url": "https://www.youtube.com/@StudyIQeducation",
+          "subjects": ["General Test", "Domain Subjects"],
+          "subscribers": "5M+",
+          "note": "Good for General Test section."
+        },
+        {
+          "channel": "Exampur",
+          "url": "https://www.youtube.com/@Exampur",
+          "subjects": ["CUET Specific"],
+          "subscribers": "3M+",
+          "note": "Dedicated CUET content."
+        }
+      ],
+      "books": [
+        {
+          "subject": "General Test",
+          "books": [
+            {"name": "Oswaal CUET General Test", "price": "₹400", "essential": true},
+            {"name": "Arihant CUET", "price": "₹500", "essential": false}
+          ]
+        },
+        {
+          "subject": "Domain Subjects",
+          "books": [
+            {"name": "NCERT (11th & 12th for your chosen subjects)", "price": "Free", "essential": true},
+            {"name": "Subject-specific Oswaal/Arihant", "price": "₹300-500 each", "essential": false}
+          ],
+          "note": "Choose domain subjects based on your target course."
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "NTA CUET Mock Test",
+          "url": "https://cuet.samarth.ac.in",
+          "tests": "Official mocks",
+          "cost": "Free"
+        },
+        {
+          "platform": "Embibe CUET",
+          "url": "https://www.embibe.com",
+          "tests": "Subject-wise tests",
+          "cost": "Free tier"
+        }
+      ],
+      "ncert": {
+        "note": "CUET is NCERT-heavy. Whatever subjects you choose, finish NCERT first.",
+        "url": "https://ncert.nic.in/textbook.php"
+      },
+      "previousPapers": {
+        "url": "https://cuet.samarth.ac.in",
+        "years": "2022-2024 (CUET is new)",
+        "note": "Only 2 years of papers available. Practice heavily."
+      },
+      "totalEstimatedCost": "₹500-2000 (depending on subjects chosen)"
+    },
+    "upsc-cse": {
+      "examId": "upsc-cse",
+      "examName": "UPSC CSE",
+      "youtube": [
+        {
+          "channel": "Study IQ IAS",
+          "url": "https://www.youtube.com/@StudyIQEducation",
+          "subjects": ["Current Affairs", "Optional Subjects"],
+          "subscribers": "5M+",
+          "note": "King of UPSC YouTube. Daily current affairs."
+        },
+        {
+          "channel": "Drishti IAS",
+          "url": "https://www.youtube.com/@DrishtiIASVideos",
+          "subjects": ["GS", "Current Affairs", "Essay"],
+          "subscribers": "2M+",
+          "note": "Quality content. No fluff."
+        },
+        {
+          "channel": "Unacademy UPSC",
+          "url": "https://www.youtube.com/@UnacademyUPSC",
+          "subjects": ["All subjects"],
+          "subscribers": "3M+",
+          "note": "Good teachers, but premium content pushed heavily."
+        }
+      ],
+      "books": [
+        {
+          "subject": "General Studies",
+          "books": [
+            {"name": "NCERT (6th to 12th)", "price": "Free", "essential": true},
+            {"name": "Laxmikant Indian Polity", "price": "₹800", "essential": true},
+            {"name": "Spectrum Modern History", "price": "₹600", "essential": true},
+            {"name": "Geography Certificate Series (GC Leong)", "price": "₹700", "essential": true},
+            {"name": "Indian Economy by Ramesh Singh", "price": "₹600", "essential": true}
+          ],
+          "note": "These 5 books + NCERT = Your foundation. Non-negotiable."
+        },
+        {
+          "subject": "Current Affairs",
+          "books": [
+            {"name": "The Hindu (Daily)", "price": "₹300/month", "essential": true},
+            {"name": "Yojana Magazine (Monthly)", "price": "₹50/month", "essential": true},
+            {"name": "Kurukshetra Magazine (Monthly)", "price": "₹50/month", "essential": false}
+          ]
+        },
+        {
+          "subject": "Optional Subject",
+          "books": [
+            {"name": "Depends on your optional (PSIR/Geography/Sociology/etc.)", "price": "₹2000-5000", "essential": true}
+          ],
+          "note": "Choose optional wisely. Don't follow crowd."
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "Vision IAS",
+          "url": "https://www.visionias.in",
+          "tests": "Monthly current affairs tests",
+          "cost": "Free registration required"
+        },
+        {
+          "platform": "ClearIAS",
+          "url": "https://www.clearias.com",
+          "tests": "Prelims & Mains tests",
+          "cost": "Free"
+        }
+      ],
+      "ncert": {
+        "classes": "6th to 12th (all subjects - History, Geography, Polity, Science)",
+        "url": "https://ncert.nic.in/textbook.php",
+        "note": "Read NCERT 3 times. Then read standard books. Then read NCERT again."
+      },
+      "previousPapers": {
+        "url": "https://www.upsc.gov.in/examination/previous-question-papers",
+        "years": "Last 10 years minimum",
+        "note": "UPSC doesn't repeat questions but repeats concepts. Analyze deeply."
+      },
+      "telegram": [
+        {
+          "name": "UPSC Pathshala",
+          "note": "Daily current affairs + study material shared."
+        }
+      ],
+      "reddit": {
+        "subreddit": "r/UPSC",
+        "url": "https://www.reddit.com/r/UPSC/",
+        "note": "Active community. Good for doubts and strategy."
+      },
+      "totalEstimatedCost": "₹10,000-25,000 (if self-study). Add ₹1-2 lakh if coaching."
+    },
+    "ssc-cgl": {
+      "examId": "ssc-cgl",
+      "examName": "SSC CGL",
+      "youtube": [
+        {
+          "channel": "Adda247",
+          "url": "https://www.youtube.com/@Adda247",
+          "subjects": ["Quant", "Reasoning", "English", "GK"],
+          "subscribers": "5M+",
+          "note": "SSC specialist. Best for SSC exams.",
+          "recommended": true
+        },
+        {
+          "channel": "Study IQ",
+          "url": "https://www.youtube.com/@StudyIQeducation",
+          "subjects": ["Current Affairs", "GK"],
+          "subscribers": "5M+",
+          "note": "Good for GK section."
+        },
+        {
+          "channel": "SSC Adda",
+          "url": "https://www.youtube.com/@SSCAdda247",
+          "subjects": ["All sections"],
+          "subscribers": "2M+",
+          "note": "Dedicated SSC content."
+        }
+      ],
+      "books": [
+        {
+          "subject": "Quantitative Aptitude",
+          "books": [
+            {"name": "Kiran's SSC CGL Mathematics", "price": "₹400", "essential": true},
+            {"name": "Rakesh Yadav Math Class Notes", "price": "₹500", "essential": false}
+          ]
+        },
+        {
+          "subject": "English",
+          "books": [
+            {"name": "SP Bakshi English", "price": "₹300", "essential": true},
+            {"name": "Kiran's SSC English", "price": "₹400", "essential": false}
+          ]
+        },
+        {
+          "subject": "General Awareness",
+          "books": [
+            {"name": "Lucent GK", "price": "₹200", "essential": true},
+            {"name": "Manorama Yearbook", "price": "₹300", "essential": false}
+          ]
+        },
+        {
+          "subject": "Reasoning",
+          "books": [
+            {"name": "Kiran's SSC Reasoning", "price": "₹400", "essential": true}
+          ]
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "SSC Adda App",
+          "url": "Check app store",
+          "tests": "Daily quizzes + full-length tests",
+          "cost": "Free tier available"
+        },
+        {
+          "platform": "Testbook SSC CGL",
+          "url": "https://testbook.com/ssc-cgl",
+          "tests": "10+ free tests",
+          "cost": "Free registration"
+        }
+      ],
+      "previousPapers": {
+        "url": "https://ssc.nic.in/previous-year-papers",
+        "years": "Last 10 years",
+        "note": "SSC repeats patterns. Practice heavily."
+      },
+      "telegram": [
+        {
+          "name": "SSC CGL 2025",
+          "note": "Daily current affairs + shortcuts shared."
+        }
+      ],
+      "totalEstimatedCost": "₹2000-5000 (books + test series)"
+    },
+    "gate": {
+      "examId": "gate",
+      "examName": "GATE",
+      "youtube": [
+        {
+          "channel": "Unacademy GATE",
+          "url": "https://www.youtube.com/@UnacademyGATE",
+          "subjects": ["All engineering branches"],
+          "subscribers": "2M+",
+          "note": "Good quality. Branch-specific playlists."
+        },
+        {
+          "channel": "GATE Academy",
+          "url": "https://www.youtube.com/@GATEAcademy",
+          "subjects": ["CS/EC/ME/CE"],
+          "subscribers": "1M+",
+          "note": "Concept-focused teaching."
+        }
+      ],
+      "books": [
+        {
+          "subject": "CS/IT",
+          "books": [
+            {"name": "Made Easy GATE CS Handbook", "price": "₹600", "essential": true},
+            {"name": "Previous Year GATE CS Papers", "price": "₹400", "essential": true}
+          ]
+        },
+        {
+          "subject": "EC",
+          "books": [
+            {"name": "Made Easy GATE EC Handbook", "price": "₹600", "essential": true}
+          ]
+        },
+        {
+          "note": "Books vary by branch. Get standard reference + previous papers."
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "GATE Overflow",
+          "url": "https://gateoverflow.in",
+          "tests": "Question bank + discussions",
+          "cost": "Free",
+          "note": "CS branch students: This is GOLD. Use it."
+        },
+        {
+          "platform": "GATE Academy App",
+          "url": "Check app store",
+          "tests": "5+ free tests",
+          "cost": "Free tier"
+        }
+      ],
+      "previousPapers": {
+        "url": "https://gate.iitkgp.ac.in/previous-question-papers",
+        "years": "Last 20 years",
+        "note": "GATE repeats concepts heavily. Solve 10+ years minimum."
+      },
+      "totalEstimatedCost": "₹2000-8000 (branch-specific books + test series)"
+    },
+    "cat": {
+      "examId": "cat",
+      "examName": "CAT",
+      "youtube": [
+        {
+          "channel": "Rodha",
+          "url": "https://www.youtube.com/@RodhabyIQuanta",
+          "subjects": ["Quant", "DILR", "VARC"],
+          "subscribers": "500K+",
+          "note": "Best free CAT prep. Bar none.",
+          "recommended": true
+        },
+        {
+          "channel": "Unacademy CAT",
+          "url": "https://www.youtube.com/@UnacademyCAT",
+          "subjects": ["All sections"],
+          "subscribers": "1M+",
+          "note": "Good teachers, premium pushed."
+        }
+      ],
+      "books": [
+        {
+          "subject": "Quantitative Aptitude",
+          "books": [
+            {"name": "Arun Sharma Quantitative Aptitude", "price": "₹500", "essential": true}
+          ]
+        },
+        {
+          "subject": "DILR",
+          "books": [
+            {"name": "Arun Sharma Logical Reasoning & Data Interpretation", "price": "₹500", "essential": true}
+          ]
+        },
+        {
+          "subject": "VARC",
+          "books": [
+            {"name": "Arun Sharma Verbal Ability", "price": "₹500", "essential": true},
+            {"name": "Read: The Hindu, The Economist (daily)", "price": "Newspaper subscription", "essential": true}
+          ]
+        }
+      ],
+      "freeMockTests": [
+        {
+          "platform": "IIM CAT Official Mocks",
+          "url": "https://iimcat.ac.in",
+          "tests": "2 official mocks",
+          "cost": "Free",
+          "note": "Take these FIRST. See actual interface."
+        },
+        {
+          "platform": "Cracku CAT Mocks",
+          "url": "https://cracku.in",
+          "tests": "10+ free mocks",
+          "cost": "Free"
+        }
+      ],
+      "previousPapers": {
+        "url": "https://iimcat.ac.in/per/g01/pub/756/ASM/WebPortal/1/previous-year-papers.html",
+        "years": "Last 5 years",
+        "note": "CAT changes pattern frequently. Focus on recent papers."
+      },
+      "telegram": [
+        {
+          "name": "CAT 2025 Prep",
+          "note": "Daily VARC practice + mocks shared."
+        }
+      ],
+      "reddit": {
+        "subreddit": "r/CATpreparation",
+        "url": "https://www.reddit.com/r/CATpreparation/",
+        "note": "Active community. Good for strategy discussions."
+      },
+      "totalEstimatedCost": "₹2000-10000 (books + mocks). Or ₹50K-1.5L if coaching."
+    }
+  },
+  "generalResources": {
+    "freePlatforms": [
+      {
+        "name": "Khan Academy",
+        "url": "https://www.khanacademy.org",
+        "subjects": "Math, Science (especially good for basics)",
+        "note": "If your fundamentals are weak, start here."
+      },
+      {
+        "name": "NPTEL",
+        "url": "https://nptel.ac.in",
+        "subjects": "Engineering, Science, Humanities (college-level)",
+        "note": "IIT professors teaching. Free certificates too."
+      },
+      {
+        "name": "SWAYAM",
+        "url": "https://swayam.gov.in",
+        "subjects": "All subjects (school to PhD level)",
+        "note": "Government's MOOC platform. Underrated."
+      }
+    ],
+    "appsToDownload": [
+      {
+        "name": "Doubtnut",
+        "platform": "Android/iOS",
+        "use": "Snap photo of question, get video solution",
+        "cost": "Free"
+      },
+      {
+        "name": "Photomath",
+        "platform": "Android/iOS",
+        "use": "Math problem solver (step-by-step)",
+        "cost": "Free"
+      },
+      {
+        "name": "Grammarly",
+        "platform": "Browser extension",
+        "use": "English grammar checker",
+        "cost": "Free tier"
+      }
+    ],
+    "studyTips": [
+      "Don't collect resources. USE them. 1 good book finished > 10 books bought.",
+      "YouTube is great but don't binge-watch. 2 hours max per day.",
+      "Mock tests > Theory. Practice > Passive learning.",
+      "Join 2-3 Telegram groups max. More = distraction.",
+      "Free doesn't mean inferior. Use free resources first, then decide if paid needed.",
+      "Your competition is studying. Stop collecting PDFs, start solving questions."
+    ]
+  },
+  "metadata": {
+    "lastUpdated": "2025-12-02",
+    "totalResources": "100+ (across all exams)",
+    "note": "All resources are FREE or low-cost. No coaching necessary if you're disciplined."
+  }
+}
+
